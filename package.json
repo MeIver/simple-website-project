@@ -1,0 +1,13 @@
+{
+    "name": "simple-website-project",
+    "version": "1.0.0",
+    "description": "A simple website template",
+    "main": "index.html",
+    "scripts": {
+        "start": "npx serve .",
+        "test": "echo \"No tests specified\""
+    },
+    "keywords": ["website", "template", "simple"],
+    "author": "Web Developer",
+    "license": "MIT"
+}

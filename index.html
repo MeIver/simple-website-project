@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Website</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌐</text></svg>">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">SimpleSite</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="menu-toggle">☰</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <h1>Welcome to Simple Website</h1>
+            <p>A clean, responsive website template</p>
+            <button id="cta-button" class="cta-button">Get Started</button>
+        </section>
+
+        <section id="about" class="content-section">
+            <h2>About Us</h2>
+            <p>This is a simple website template designed for learning and quick prototyping.</p>
+            <div class="features">
+                <div class="feature-card">
+                    <h3>Fast</h3>
+                    <p>Lightweight and optimized for performance.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Responsive</h3>
+                    <p>Works on all devices and screen sizes.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Simple</h3>
+                    <p>Easy to understand and modify.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="content-section">
+            <h2>Our Services</h2>
+            <ul class="services-list">
+                <li>Web Design</li>
+                <li>Development</li>
+                <li>Maintenance</li>
+                <li>Support</li>
+            </ul>
+        </section>
+
+        <section id="contact" class="content-section">
+            <h2>Contact Us</h2>
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="submit-button">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Simple Website. All rights reserved.</p>
+        <p id="visitor-count">Visitor count: <span>0</span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
